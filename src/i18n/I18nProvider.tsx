@@ -1,24 +1,6 @@
-import React, { createContext, useEffect, useMemo, useState } from 'react'
+import React, { useEffect, useMemo, useState } from 'react'
 import { getTranslation, type Language } from './translations'
-
-type I18nContextValue = {
-  lang: Language
-  setLang: (lang: Language) => void
-  t: (keyPath: string) => string
-}
-
-const I18nContext = createContext<I18nContextValue | null>(null)
-
-const STORAGE_KEY = 'albcon.lang'
-
-function getInitialLang(): Language {
-  const saved = localStorage.getItem(STORAGE_KEY)
-  if (saved === 'sq' || saved === 'en') return saved
-  const nav = (navigator.language || '').toLowerCase()
-  // Albanian locales usually start with "sq"
-  if (nav.startsWith('sq')) return 'sq'
-  return 'sq'
-}
+import { getInitialLang, I18nContext, STORAGE_KEY, type I18nContextValue } from './context'
 
 export function I18nProvider({ children }: { children: React.ReactNode }) {
   const [lang, setLangState] = useState<Language>(() => {
@@ -51,13 +33,5 @@ export function I18nProvider({ children }: { children: React.ReactNode }) {
   )
 
   return <I18nContext.Provider value={value}>{children}</I18nContext.Provider>
-}
-
-export function useI18n(): I18nContextValue {
-  const ctx = React.useContext(I18nContext)
-  if (!ctx) {
-    throw new Error('useI18n must be used within I18nProvider')
-  }
-  return ctx
 }
 

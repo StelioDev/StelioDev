@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { clsx } from 'clsx'
 import { LanguageToggle } from './components/LanguageToggle'
-import { useI18n } from './i18n/I18nProvider'
+import { useI18n } from './i18n/useI18n'
 
 type ContactForm = {
   name: string

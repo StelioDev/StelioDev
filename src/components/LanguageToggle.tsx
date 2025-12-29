@@ -1,5 +1,5 @@
 import { clsx } from 'clsx'
-import { useI18n } from '../i18n/I18nProvider'
+import { useI18n } from '../i18n/useI18n'
 
 export function LanguageToggle() {
   const { lang, setLang, t } = useI18n()
