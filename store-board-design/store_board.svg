@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--
+  Store Board Design (A1 Portrait 594x841mm)
+  - Edit in Inkscape/Figma/Illustrator
+  - Replace the "LOGO" box with your logo
+  - Replace the QR placeholder with an actual QR code
+-->
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="594mm"
+  height="841mm"
+  viewBox="0 0 594 841"
+  version="1.1">
+
+  <defs>
+    <!-- Background gradient -->
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="55%" stop-color="#101B33"/>
+      <stop offset="100%" stop-color="#0B1220"/>
+    </linearGradient>
+
+    <!-- Accent gradient -->
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22C55E"/>
+      <stop offset="55%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+
+    <!-- Soft glow -->
+    <filter id="glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feColorMatrix in="blur" type="matrix"
+        values="1 0 0 0 0
+                0 1 0 0 0
+                0 0 1 0 0
+                0 0 0 0.65 0" result="glowBlur"/>
+      <feMerge>
+        <feMergeNode in="glowBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Card shadow -->
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="594" height="841" fill="url(#bgGrad)"/>
+
+  <!-- Decorative circles -->
+  <circle cx="85" cy="120" r="90" fill="#22C55E" opacity="0.10"/>
+  <circle cx="520" cy="170" r="140" fill="#60A5FA" opacity="0.10"/>
+  <circle cx="500" cy="720" r="170" fill="#A78BFA" opacity="0.08"/>
+
+  <!-- Top accent bar -->
+  <rect x="42" y="40" width="510" height="6" rx="3" fill="url(#accentGrad)" filter="url(#glow)"/>
+
+  <!-- Header row -->
+  <g transform="translate(42,62)">
+    <!-- Logo placeholder -->
+    <rect x="0" y="0" width="78" height="78" rx="14" fill="#0F1B33" stroke="#2A3A66" stroke-width="1.2" filter="url(#shadow)"/>
+    <text x="39" y="44" text-anchor="middle"
+      font-family="Inter, Arial, Helvetica, sans-serif"
+      font-size="14"
+      font-weight="700"
+      fill="#E5E7EB">LOGO</text>
+    <text x="39" y="62" text-anchor="middle"
+      font-family="Inter, Arial, Helvetica, sans-serif"
+      font-size="9"
+      font-weight="500"
+      fill="#94A3B8">replace me</text>
+
+    <!-- Brand name -->
+    <text x="98" y="28"
+      font-family="Inter, Arial, Helvetica, sans-serif"
+      font-size="18"
+      font-weight="700"
+      fill="#E5E7EB">YOUR STORE NAME</text>
+
+    <!-- Tagline -->
+    <text x="98" y="52"
+      font-family="Inter, Arial, Helvetica, sans-serif"
+      font-size="12"
+      font-weight="500"
+      fill="#94A3B8">Quality products " Friendly service " Great prices</text>
+  </g>
+
+  <!-- Main headline -->
+  <g transform="translate(42,175)">
+    <text x="0" y="0"
+      font-family="Inter, Arial, Helvetica, sans-serif"
+      font-size="54"
+      font-weight="800"
+      fill="#F9FAFB"
+      letter-spacing="-0.6">WELCOME</text>
+    <text x="0" y="58"
+      font-family="Inter, Arial, Helvetica, sans-serif"
+      font-size="28"
+      font-weight="700"
+      fill="#E5E7EB">TO OUR STORE</text>
+
+    <text x="0" y="95"
+      font-family="Inter, Arial, Helvetica, sans-serif"
+      font-size="14"
+      font-weight="500"
+      fill="#AAB6D3">New arrivals weekly. Ask staff for today's deals.</text>
+  </g>
+
+  <!-- Offer badge -->
+  <g transform="translate(42,330)" filter="url(#shadow)">
+    <rect x="0" y="0" width="510" height="110" rx="22" fill="#0F1B33" stroke="#2A3A66" stroke-width="1.2"/>
+    <rect x="0" y="0" width="510" height="110" rx="22" fill="url(#accentGrad)" opacity="0.10"/>
+
+    <text x="26" y="44"
+      font-family="Inter, Arial, Helvetica, sans-serif"
+      font-size="14"
+      font-weight="700"
+      fill="#C7D2FE">TODAY'S SPECIAL</text>
+    <text x="26" y="82"
+      font-family="Inter, Arial, Helvetica, sans-serif"
+      font-size="32"
+      font-weight="900"
+      fill="#F9FAFB">BUY 1 GET 1</text>
+
+    <text x="336" y="56"
+      font-family="Inter, Arial, Helvetica, sans-serif"
+      font-size="13"
+      font-weight="600"
+      fill="#E5E7EB">Valid on select items</text>
+    <text x="336" y="80"
+      font-family="Inter, Arial, Helvetica, sans-serif"
+      font-size="12"
+      font-weight="500"
+      fill="#94A3B8">While stocks last</text>
+
+    <!-- small accent pill -->
+    <rect x="372" y="22" width="118" height="26" rx="13" fill="url(#accentGrad)" opacity="0.95" filter="url(#glow)"/>
+    <text x="431" y="40" text-anchor="middle"
+      font-family="Inter, Arial, Helvetica, sans-serif"
+      font-size="12"
+      font-weight="800"
+      fill="#0B1220">LIMITED</text>
+  </g>
+
+  <!-- Services cards -->
+  <g transform="translate(42,470)">
+    <rect x="0" y="0" width="510" height="230" rx="24" fill="#0B162E" stroke="#263A66" stroke-width="1.2" filter="url(#shadow)"/>
+    <rect x="0" y="0" width="510" height="230" rx="24" fill="url(#accentGrad)" opacity="0.06"/>
+
+    <text x="26" y="44"
+      font-family="Inter, Arial, Helvetica, sans-serif"
+      font-size="18"
+      font-weight="800"
+      fill="#F9FAFB">WHY SHOP WITH US</text>
+    <text x="26" y="70"
+      font-family="Inter, Arial, Helvetica, sans-serif"
+      font-size="12"
+      font-weight="500"
+      fill="#94A3B8">Fast help, honest pricing, and a clean, friendly store.</text>
+
+    <!-- Bullet 1 -->
+    <circle cx="30" cy="108" r="6" fill="#22C55E"/>
+    <text x="46" y="112"
+      font-family="Inter, Arial, Helvetica, sans-serif"
+      font-size="14"
+      font-weight="700"
+      fill="#E5E7EB">Great deals daily</text>
+    <text x="46" y="132"
+      font-family="Inter, Arial, Helvetica, sans-serif"
+      font-size="12"
+      font-weight="500"
+      fill="#94A3B8">Promos and bundles available in-store.</text>
+
+    <!-- Bullet 2 -->
+    <circle cx="30" cy="160" r="6" fill="#60A5FA"/>
+    <text x="46" y="164"
+      font-family="Inter, Arial, Helvetica, sans-serif"
+      font-size="14"
+      font-weight="700"
+      fill="#E5E7EB">New stock every week</text>
+    <text x="46" y="184"
+      font-family="Inter, Arial, Helvetica, sans-serif"
+      font-size="12"
+      font-weight="500"
+      fill="#94A3B8">Fresh arrivals and seasonal items.</text>
+
+    <!-- Bullet 3 -->
+    <circle cx="30" cy="212" r="6" fill="#A78BFA"/>
+    <text x="46" y="216"
+      font-family="Inter, Arial, Helvetica, sans-serif"
+      font-size="14"
+      font-weight="700"
+      fill="#E5E7EB">Friendly support</text>
+    <text x="46" y="236"
+      font-family="Inter, Arial, Helvetica, sans-serif"
+      font-size="12"
+      font-weight="500"
+      fill="#94A3B8">Ask us - happy to help you choose.</text>
+  </g>
+
+  <!-- QR + Contact -->
+  <g transform="translate(42,720)">
+    <!-- QR placeholder -->
+    <rect x="0" y="0" width="100" height="100" rx="18" fill="#0F1B33" stroke="#2A3A66" stroke-width="1.2" filter="url(#shadow)"/>
+    <rect x="16" y="16" width="68" height="68" rx="10" fill="#111C36" stroke="#334B7D" stroke-width="1"/>
+    <text x="50" y="54" text-anchor="middle"
+      font-family="Inter, Arial, Helvetica, sans-serif"
+      font-size="12"
+      font-weight="800"
+      fill="#E5E7EB">QR</text>
+    <text x="50" y="74" text-anchor="middle"
+      font-family="Inter, Arial, Helvetica, sans-serif"
+      font-size="9"
+      font-weight="600"
+      fill="#94A3B8">scan me</text>
+
+    <!-- Contact card -->
+    <g transform="translate(118,0)" filter="url(#shadow)">
+      <rect x="0" y="0" width="392" height="100" rx="22" fill="#0F1B33" stroke="#2A3A66" stroke-width="1.2"/>
+      <rect x="0" y="0" width="392" height="100" rx="22" fill="url(#accentGrad)" opacity="0.08"/>
+
+      <text x="22" y="34"
+        font-family="Inter, Arial, Helvetica, sans-serif"
+        font-size="14"
+        font-weight="800"
+        fill="#F9FAFB">FIND US / CONTACT</text>
+
+      <text x="22" y="58"
+        font-family="Inter, Arial, Helvetica, sans-serif"
+        font-size="12"
+        font-weight="600"
+        fill="#E5E7EB">Address:</text>
+      <text x="84" y="58"
+        font-family="Inter, Arial, Helvetica, sans-serif"
+        font-size="12"
+        font-weight="500"
+        fill="#94A3B8">123 Main Street, Your City</text>
+
+      <text x="22" y="80"
+        font-family="Inter, Arial, Helvetica, sans-serif"
+        font-size="12"
+        font-weight="600"
+        fill="#E5E7EB">Phone:</text>
+      <text x="72" y="80"
+        font-family="Inter, Arial, Helvetica, sans-serif"
+        font-size="12"
+        font-weight="500"
+        fill="#94A3B8">(000) 000-0000</text>
+
+      <text x="206" y="80"
+        font-family="Inter, Arial, Helvetica, sans-serif"
+        font-size="12"
+        font-weight="600"
+        fill="#E5E7EB">Social:</text>
+      <text x="255" y="80"
+        font-family="Inter, Arial, Helvetica, sans-serif"
+        font-size="12"
+        font-weight="500"
+        fill="#94A3B8">@yourhandle</text>
+    </g>
+  </g>
+
+  <!-- Bottom note -->
+  <text x="297" y="834" text-anchor="middle"
+    font-family="Inter, Arial, Helvetica, sans-serif"
+    font-size="10"
+    font-weight="500"
+    fill="#6B7280">Edit this template " Export to PDF for printing</text>
+
+</svg>
